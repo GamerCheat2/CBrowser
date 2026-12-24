@@ -7,6 +7,10 @@
 ## 📱 Screens
 
 ![CBrowser screens](docs/screens.png)
+![CBrowser screens](docs/screens1.png)
+![CBrowser screens](docs/screens2.png)
+![CBrowser screens](docs/screens3.png)
+![CBrowser screens](docs/screens4.png)
 
 <sub>Illustrations only. The actual app may look different.</sub>
 
