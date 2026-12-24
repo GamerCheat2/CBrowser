@@ -31,5 +31,8 @@
 ## 🙏 Credits
 
 Built with Mozilla's [GeckoView](https://mozilla.github.io/geckoview/) (MPL 2.0). This project is not affiliated with Mozilla.
+## 📢 Feedback 
+
+Telegram: https://t.me/Hxhg02#
 
 © 2026 CBrowser. All rights reserved.
