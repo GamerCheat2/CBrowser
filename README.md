@@ -2,7 +2,7 @@
 
 <p align="center"><b>A compact Android browser with Firefox extension support.</b></p>
 
-<p align="center"><a href="../../releases/latest"><b>⬇️ Download APK</b></a> · <a href="https://gamercheat2.github.io/CBowser/"><b>🌐 Website</b></a></p>
+<p align="center"><a href="../../releases/latest"><b>⬇️ Download APK</b></a> · <a href="https://gamercheat2.github.io/CBrowser/"><b>🌐 Website</b></a></p>
 
 ## 📱 Screens
 
